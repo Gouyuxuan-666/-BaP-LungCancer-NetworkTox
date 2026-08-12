@@ -1,0 +1,74 @@
+=== Immune Infiltration Analysis ===
+2026-08-12 14:51:28.990111 
+
+Loaded: 2251 x 11502, T=1903 N=348
+
+=== 1. ssGSEA ===
+ssGSEA: 22 cell types x 2251 samples
+null device 
+          1 
+Boxplot saved
+null device 
+          1 
+Heatmap saved
+null device 
+          1 
+Correlation saved
+
+=== 2. xCell ===
+xCell failed: there is no package called 'xCell' 
+
+=== 3. CIBERSORT ===
+CIBERSORT failed: there is no package called 'immunedeconv' 
+
+=== mcp_counter ===
+mcp_counter failed: could not find function "deconvolute"
+
+=== epic ===
+epic failed: could not find function "deconvolute"
+
+=== timer ===
+timer failed: could not find function "deconvolute"
+
+=== Immune-Gene Correlation ===
+Gene correlation saved
+Top immune-gene correlations:
+  Mast_cells - ADH1B: 0.665
+  Fibroblasts - COL10A1: 0.613
+  Endothelial - ADH1B: 0.607
+  Endothelial - FAM107A: 0.584
+  Mast_cells - FXYD1: 0.583
+  Dendritic_cells - ADH1B: 0.576
+  Endothelial - FHL1: 0.546
+  Endothelial - FXYD1: 0.543
+  Fibroblasts - COL11A1: 0.530
+  Mast_cells - FHL1: 0.521
+  Mast_cells - CPED1: 0.488
+  Mast_cells - FAM107A: 0.488
+  Dendritic_cells - FXYD1: 0.486
+  Dendritic_cells - FHL1: 0.469
+  Endothelial - CPED1: 0.441
+  Dendritic_cells - CPED1: 0.440
+  Dendritic_cells - FAM107A: 0.420
+  Epithelial - SNCA: -0.393
+  Epithelial - NRN1: -0.367
+  Plasma_cells - MMP12: 0.357
+
+=== Immune Diff ===
+Top immune differences T vs N:
+  Endothelial: log2FC=-3.260, FDR=2.56e-28
+  Mast_cells: log2FC=-2.942, FDR=1.26e-22
+  Dendritic_cells: log2FC=-1.757, FDR=1.52e-16
+  Treg: log2FC=NaN, FDR=3.90e-09
+  NK_cells: log2FC=-1.701, FDR=2.54e-07
+  Plasma_cells: log2FC=5.558, FDR=1.28e-05
+  Epithelial: log2FC=2.174, FDR=3.40e-05
+  Exhausted_CD8: log2FC=1.899, FDR=9.98e-05
+  CD4+_T_cells: log2FC=-1.240, FDR=1.60e-03
+  Th1_cells: log2FC=2.492, FDR=4.81e-03
+null device 
+          1 
+Diff bar saved
+
+=== Immune Analysis DONE ===
+2026-08-12 14:51:43.306007 

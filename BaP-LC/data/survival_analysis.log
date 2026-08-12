@@ -1,0 +1,52 @@
+=== Survival Analysis ===
+2026-08-12 15:31:57.552086 
+
+=== Clinical Data ===
+Clinical: 706 samples, 148 vars
+Samples with OS data: 629 (Dead=239)
+Median OS: 701 days
+Tumor patients: 507 (Dead=183)
+Median OS: 658 days (1.8 years)
+
+=== Expression Data ===
+Expression: 35459 genes x 10535 samples
+
+=== Matching ===
+Matched samples: 500
+Analysis: 500 patients, 35459 genes
+v8b genes available: 30/30
+
+=== Lasso-Cox ===
+Lambda.min: 0.0164, Lambda.1se: 0.0960
+Selected genes: 19
+COL11A1, COL10A1, GPC3, NRN1, PCOLCE2, FHL1, SNCA, CPED1, C1orf115, CST1, ABCA8, FERMT2, GNG11, CAV1, MMP11, RASIP1, COMP, RBP4, CA4 
+Final genes: 19
+
+=== Multivariate Cox ===
+C-index: 0.675
+
+=== KM Curves ===
+null device 
+          1 
+KM saved
+Gene KM saved
+
+=== Forest Plot ===
+null device 
+          1 
+Forest saved
+
+=== Nomogram ===
+null device 
+          1 
+Nomogram barplot saved
+
+=== Saving ===
+
+=== Heatmap ===
+null device 
+          1 
+Heatmap saved
+
+=== Survival Analysis DONE ===
+2026-08-12 15:33:00.490999 
